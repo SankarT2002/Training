@@ -1,0 +1,33 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+	pageEncoding="UTF-8"%>
+	<%@ page import="com.project.batch.model.User" %>
+	<%@ page import="" %>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>All Users List</title>
+</head>
+<body>
+	<h1>All Users</h1>
+	<hr>
+	<div>
+		<table>
+			<thead>
+				<tr>
+					<th>ID</th>
+					<th>Name</th>
+					<th>E-Mail</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td></td>
+
+				</tr>
+			</tbody>
+		</table>
+		<li><a href=""><button>Add User</button></a></li>
+	</div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+package com.Training.Application;
+
+public class CreditCard extends PaymentsOOPS {
+	
+double amount;
+
+public CreditCard(double amount) {
+	this.amount = amount;
+}
+
+void creditcardpay() {
+	
+}
+
+
+}

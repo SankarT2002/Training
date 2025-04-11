@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        .gym {
+            display: grid;
+            width: 600px;
+            Height: 700px;
+            
+            grid-template-areas:
+                "header header header"
+                "main main main"
+                "main main main"
+                "main main main"
+                "main main main"
+                "main main main"
+                "main main main"
+                "footer footer footer";
+            /* grid-template-columns: 1fr;
+            grid-template-rows: 1fr 20fr 1fr; */
+
+        }
+
+        .header {
+            background-color: darkmagenta;
+            text-align: center;
+            align-items: center;
+            justify-content: center;
+            grid-area: header;
+        }
+
+        .footer {
+            background-color: darkmagenta;
+            align-items: center;
+            text-align: center;
+            justify-content: center;
+            grid-area: footer;
+        }
+
+        .main {
+            background-color: peachpuff;
+            grid-area: main;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @keyframes circleanimation {
+           0%{
+            left:40%;
+            top:0%;
+           } 
+           50%{
+            left:40%;
+            top:77%;
+           }
+
+           100%{
+            left:40%;
+            top:0%;
+           } 
+        }
+
+        .circle {
+            justify-content: center;
+            height: 90px;
+            width: 90px;
+            background-color: maroon;
+            border-radius: 50%;position: relative;
+            left: 0%;
+            top: 10px;
+            animation-name: circleanimation;
+            animation-duration: 1s;
+            animation-delay: 1s;
+            animation-iteration-count: infinite;
+            animation-direction: normal;
+            animation-timing-function: linear;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="gym">
+        <div class="header">
+            <h1>FITNESS FREAK</h1>
+        </div>
+
+        <div class="main">
+            <div class="circle"></div>
+
+        </div>
+
+        <div class="footer">
+            <h1>Come and turn yourself a Fitness Freak !!! at low cost</h1>
+        </div>
+    </div>
+</body>
+
+</html>

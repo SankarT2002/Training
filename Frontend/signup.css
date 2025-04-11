@@ -1,0 +1,13 @@
+#signup{
+    text-align: center;
+    font-size: 1.5rem;
+    font-style: italic;
+    font-weight: bolder;
+    background-color: cornsilk;
+}
+#button{
+    background-color:rgb(165, 0, 143);
+    font-size: larger;
+    font-style: italic;
+    border: 5px black double;
+}

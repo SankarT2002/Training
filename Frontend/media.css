@@ -1,0 +1,13 @@
+
+html{
+    background-color:burlywood;
+}
+img{
+    width: 45%;
+    object-position: right top;
+}
+main{
+    position: absolute; top: 0px; right: 0px;
+    width:45%; 
+    font-size: 1.2rem;
+}

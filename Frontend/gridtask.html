@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .grid{
+            display: grid;
+            gap: 20px;
+            width:100%;
+            height:97vh;
+        }
+        .left{
+            background-color: brown;
+            width:20%;
+            height:97vh;
+        }
+
+        .header{
+            background-color: blueviolet;
+            width:77.25%;
+            height:50px;
+            position: absolute;
+            top:10px;
+            left:22.5%;
+        }
+
+        ul{
+            display: flex;
+            list-style: none;
+            justify-content: space-around;
+        }
+        li a{
+            color: black;
+            text-decoration: none;
+        }
+
+        .main{
+            background-color: gold;
+            width:56%;
+            height:calc(100% - 50px - 20px - 20vh - 20px );
+            position: absolute;
+            top:70px;
+            left:22.5%;
+
+        }
+        .footer{
+            background-color: darksalmon;
+            height:18vh;
+            width:calc(100% - 20% - 20px - 20px - 10px);
+            position: absolute;
+            left:22.5%;
+            top:80%;
+
+        }
+
+        .right{
+            background-color: hotpink;
+            position:absolute;
+            top:70px;
+            right:5px;
+            width:20%;
+            height:calc(100% - 50px - 20px - 20vh - 20px );
+        }
+    </style>
+</head>
+<body>
+<div class="grid">
+    <div class="left">
+        <h1>Welcome!!!</h1>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Mollitia quaerat nobis officiis officia, eos ad quo dolore, dolorum nostrum sapiente dignissimos corporis accusantium veniam dolor optio rerum et, rem voluptates?
+    </div>
+
+    <div class="header">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Blog</a>
+            <li><a href="#">Contact</a>
+            <li><a href="#">Product</a>
+    
+        </ul>
+    </div>
+
+    <div class="main">
+
+    </div>
+
+    <div class="footer">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus explicabo obcaecati quibusdam nulla neque odio ad quae doloremque, commodi, a autem. Ipsum laboriosam unde aperiam sed, impedit cupiditate odit nihil!
+        Voluptates dolores praesentium voluptas quas fuga eveniet assumenda animi nobis. Laboriosam magni voluptate, ipsa voluptatibus, repudiandae sed tenetur, itaque quam et cumque ducimus eius! Repellat accusamus laboriosam unde maiores quam!
+    </div>
+
+    <div class="right"></div>
+</div>
+</body>
+</html>

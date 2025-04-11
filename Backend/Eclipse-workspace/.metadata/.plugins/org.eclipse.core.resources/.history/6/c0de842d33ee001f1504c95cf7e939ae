@@ -1,0 +1,34 @@
+package com.Training.Application;
+
+ class TransactionHistory {
+	String name;
+	String userID;
+	String paymentType;
+	double amount;
+    double totalCreditCardAmount = 0;
+    double totalCreditCardFee = 0;
+    double totalDebitCardAmount = 0;
+    double totalUpiAmount = 0;
+    double totalUpiCashback = 0;
+    double total=0;
+    
+    
+	public TransactionHistory(String name, String userID, String paymentType, double amount) {
+		super();
+		this.name = name;
+		this.userID = userID;
+		this.paymentType = paymentType;
+		this.amount = amount;
+	}
+	int max=100;
+	int count=0;
+	TransactionHistory[] summary=new TransactionHistory[max];
+	
+	public void add(String name, String userID, String paymentType, double amount) {
+		
+	summary[count]=new TransactionHistory(name,userID,paymentType,amount);
+	}
+	
+	
+}	
+

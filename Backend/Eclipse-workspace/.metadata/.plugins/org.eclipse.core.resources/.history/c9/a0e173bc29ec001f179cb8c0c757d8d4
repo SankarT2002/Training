@@ -1,0 +1,20 @@
+package com.Training.Application;
+
+public class CreditCard extends PaymentsOOPS {
+	
+double amount;
+
+public CreditCard(double amount) {
+	this.amount = amount;
+}
+
+void creditcardpay() {
+	System.out.println("-----Credit Card Payment-----");
+	
+	System.out.println("Processing Fee: 2%");
+	
+	
+}
+
+
+}

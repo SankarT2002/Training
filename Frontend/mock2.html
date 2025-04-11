@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toggle</title>
+    <style>
+    #container{
+        background-color: rgb(232, 150, 122);
+        color: black;
+        width:400px;
+        height:400px;
+        padding-top: 20px;
+        margin: 15px;
+    }
+    p{
+        padding: 15px;
+        text-align: justify;
+    }
+    button{
+        display: block;
+        position: absolute;
+        left:200px;
+     
+    }
+    </style>
+    
+</head>
+<body>
+    <div id="container">
+        <p id="para">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam exercitationem quo voluptas optio atque alias reprehenderit, sit eum unde nam doloremque in, necessitatibus eligendi laborum libero fuga quaerat consequatur totam.
+            Exercitationem, id sapiente in libero harum corrupti culpa, delectus magni neque nesciunt asperiores molestiae? Sunt soluta qui magnam iusto inventore, corporis, blanditiis neque esse sed quam, vitae id. Aliquid, velit.
+            Tenetur nostrum totam neque quod eligendi saepe quis laudantium quia, perspiciatis temporibus facere quasi. Accusamus tenetur ex sed laborum eius expedita mollitia necessitatibus provident, aut quae atque quas nulla omnis.
+        </p>
+
+        <button type="submit" id="button">Submit</button>
+    </div>
+
+    <script>
+        const container=document.getElementById("container");
+
+        const para=document.getElementById("para");
+
+        const button=document.querySelector("#button");
+
+        const bg=window.getComputedStyle(container).backgroundColor;
+        console.log(bg);
+
+        button.addEventListener("click",toggle());
+        function toggle(){
+            if(bg=="rgb(232, 150, 122)"){
+                container.style.backgroundColor="rgb(255, 0, 0)";
+                para.style.color="white";
+                console.log(container.style.backgroundColor);
+               
+            }
+            else{
+                container.style.backgroundColor="rgb(232, 150, 122)";
+                para.style.color="black";
+            }
+            
+        }
+    </script>
+</body>
+</html>

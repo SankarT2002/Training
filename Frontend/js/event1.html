@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventListener</title>
+    <style>
+        html{
+            color:black;
+            margin: 10px;
+            background-color: lightslategray;
+        }
+        /* #container{
+            background-color: brown;
+            width:100%;
+            height: 100%;
+        } */
+        #nav{
+            height:40px;
+            background-color: cyan;
+        }
+        ol{
+            display: flex;
+           align-items: center;
+           justify-content: space-around;
+           padding: 10px;
+        }
+        li{
+            list-style: none;
+           
+        }
+        li a{
+            text-decoration: none;
+        }
+
+        #ad-section{ 
+            margin:20px;
+            padding-top: 50px;
+            padding-bottom: 10px;
+            padding-left: 180px;
+            width:85%;
+            height:300px;
+            background-color: darkmagenta;
+        }
+        #description{
+            background-color: hotpink;
+            width:80%;
+            height:200px;
+            margin-left: 10%;
+        
+        }
+        p{
+            padding: 25px;
+            text-align: justify;
+        }
+
+        #homedescription,#productsdescription,#aboutusdescription{
+            display: none;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div id="nav">
+            <ol>
+                <li> <a id="home" href="#">HOME</a></li>
+                <li><a id="products" href="#">PRODUCTS</a></li>
+                <li><a id="aboutus" href="#">ABOUT US</a></li>
+
+            </ol>
+        </div>
+
+        <div id="ad-section">
+           <img id="adimage"src="./imagesjs/flipkart (1).webp" alt="flipkart.img" width="1100px" height="250px" >
+        </div>
+
+        <div id="description">
+            <p id="default">Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore aspernatur quis ut earum perspiciatis iste ipsa recusandae accusantium ea. Maiores necessitatibus quia optio laudantium aut incidunt. Cupiditate ex animi facilis!
+            Possimus eius libero praesentium nisi qui cum non ratione iure voluptatibus odio totam veritatis saepe vitae, necessitatibus itaque quibusdam, provident minima dicta, perferendis mollitia in ipsa. Nam sequi vitae eligendi.
+            Corrupti iusto quae recusandae, cum ipsum suscipit eligendi maiores repellat voluptatum cupiditate, delectus accusamus ab iure libero, quia exercitationem magni odit natus quos voluptate omnis. Vel eum eveniet at quo.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore aspernatur quis ut earum perspiciatis iste ipsa recusandae accusantium ea. Maiores necessitatibus quia optio laudantium aut incidunt. Cupiditate ex animi facilis!
+           </p> 
+<!-- 
+            <p id="homedescription">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Doloremque eius asperiores magni ullam amet quod omnis eaque ipsum molestias hic esse, mollitia repudiandae commodi? Numquam recusandae dolorem sint ad veniam!
+            Voluptate dicta quis corporis ipsum aliquam, fugiat perferendis! Dignissimos sequi vero nisi laboriosam distinctio debitis, provident odio exercitationem quidem excepturi illo itaque suscipit. Quos ullam qui error iusto aut quam?</p>
+
+            <p id="productsdescription">Product descriptions are one of the most important parts of your ecommerce site because they serve to convince potential customers to buy your product. A good product description will give customers the details they need to know what they are buying while also being well-written enough to persuade anyone on the fence about making the purchase. On top of that, you want to be mindful of using keywords properly so your products can show up in search results when people are looking for the types of products you sell. Plus, make sure you consider additional elements like product photos and videos, as well as user reviews, in addition to your written descriptions. Let's dive into some good examples to take inspiration from.</p>
+
+            <p id="aboutusdescription">The sustainable apparel brand, PANGAIA, has a particular aesthetic.
+
+                They feature lots of natural scenes with monochromatically-clad humans in them, just as we see in this above-the-fold image on their About Us page.
+                
+                Referring to themselves as a “materials science company”, they simply describe their mission of “bringing problem-solving innovations to the world through premium lifestyle products and experiences.”
+            </p> -->
+        </div>
+
+        
+    </div>
+
+    <script src="./event1.js"></script>
+</body>
+</html>

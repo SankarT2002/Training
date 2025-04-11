@@ -1,0 +1,29 @@
+package com.Training.Application;
+
+class Payment   {
+
+	private double amount;
+	 private String type;
+	 
+	 
+	public Payment(double amount, String type) {
+		this.amount = amount;
+		this.type = type;
+	}
+	 
+	public double getamount() {
+		return amount;
+	}
+	
+	public String gettype() {
+		return type;
+	}
+	 
+	
+	public void transactiondetails() {
+		  	System.out.println("\n----- Transaction Details -----");
+	        System.out.println("Payment Type: " + type);
+	        System.out.println("Original Amount: " + amount);
+	        System.out.println("--------------------------------");
+	}
+}

@@ -1,0 +1,6 @@
+package com.Training.Application;
+
+public class CreditCard extends PaymentsOOPS {
+	
+
+}

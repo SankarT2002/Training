@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DropDown</title>
+    <style>
+        #background {
+            margin: 50px;
+            width: 500px;
+            height: 500px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Select your option:</h1>
+
+    <label>Select Your option:
+        <select name="color" id="colorDiv">
+            <option>Select Your color</option>
+            <option value="Red">Red</option>
+            <option value="Green">Green</option>
+            <option value="Blue">Blue</option>
+        </select>
+
+        <br><br>
+
+        <input type="button" id="submitcolor" value="Submit">
+
+        <div id="background"></div>
+
+        <script>
+
+            let colordiv = document.getElementById("colorDiv");
+            console.log(colordiv.value);
+
+            const favcolor = document.getElementById("submitcolor");
+
+            colordiv.addEventListener("click", () => {
+                console.log(colordiv.value);
+                let color = colordiv.value
+                let back = document.getElementById("background")
+                console.log(color == "Red");
+                if (color == "Red") {
+                    back.style.backgroundColor = "red";
+                }else if(color == "Blue"){
+                    back.style.backgroundColor = "blue"
+                }
+                else{
+                    back.style.backgroundColor = "green"
+                }
+                
+
+            });
+
+        </script>
+
+
+</body>
+
+</html>

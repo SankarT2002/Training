@@ -1,0 +1,19 @@
+Full-Stack:
+
+    Front-End:
+
+        HTML
+        CSS
+        Bootstrap
+        JavaScript
+        Reactjs
+
+    Back-end:
+        Java/python
+        bootstrap/
+
+    Database:
+        Data:
+            structred
+            unstructured
+            semistructured    

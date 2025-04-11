@@ -1,0 +1,111 @@
+html {
+  margin: 20px;
+  color: white;
+  font-size: 30px;
+}
+.flex-container1 {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: rgb(47, 79, 79);
+  margin: 7px;
+  height: 45px;
+}
+.flex-container2 {
+  display: flex;
+  flex-direction: row;
+  margin: 7px;
+  height: 45px;
+}
+#flex11 {
+  width: 8.33%;
+}
+#flex12 {
+  width: calc(100% - 8.33% - 10px);
+}
+#flex21 {
+  width: 16.66%;
+}
+#flex22 {
+  width: calc(100% - 16.66% - 10px);
+}
+
+#flex31 {
+  width: 25%;
+}
+#flex32 {
+  width: calc(100% - 25% - 10px);
+}
+
+#flex41 {
+  width: 33.32%;
+}
+#flex42 {
+  width: calc(100% - 33.32% - 10px);
+}
+
+#flex51 {
+  width: 41.65%;
+}
+
+#flex52 {
+  width: calc(100% - 41.65% - 10px);
+}
+
+#flex61 {
+  width: 50%;
+}
+
+#flex62 {
+  width: calc(100% - 50% - 10px);
+}
+
+#flex71 {
+  width: 58.33%;
+}
+
+#flex72 {
+  width: calc(100% - 58.33% - 10px);
+}
+
+#flex81 {
+  width: 66.66%;
+}
+
+#flex82 {
+  width: calc(100% - 66.66% - 10px);
+}
+
+#flex91 {
+  width: 75%;
+}
+
+#flex92 {
+  width: calc(100% - 75% - 10px);
+}
+
+#flex101 {
+  width: 83.33%;
+}
+
+#flex102 {
+  width: calc(100% - 83.33% - 10px);
+}
+
+#flex111 {
+  width: 91.65%;
+}
+
+#flex112 {
+  width: calc(100% - 91.65% - 10px);
+}
+
+.item-one {
+  margin-right: 10px;
+  background-color: rgb(47, 79, 79);
+  padding-left: 10px;
+  width: 100%;
+}
+.item-two {
+  background-color: rgb(47, 79, 79);
+  padding-left: 10px;
+}

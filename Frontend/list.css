@@ -1,0 +1,9 @@
+ul li{
+    list-style: none;
+    list-style-image: url("./images/clogo.jpg" );
+    list-style-position:inside;
+}
+img{
+    width:2px;
+    height:2px;
+}

@@ -1,0 +1,50 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+	pageEncoding="UTF-8"%>
+	<%@ page import="com.project.batch.model.User" %>
+	<%@ page import="java.util.List" %>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>All Users List</title>
+</head>
+<body>
+	<h1>All Users</h1>
+	<hr>
+	<div>
+		<table border="1">
+			<thead>
+				<tr>
+					<th>ID</th>
+					<th>Name</th>
+					<th>E-Mail</th>
+				</tr>
+			</thead>
+			<tbody>
+			<%
+			List<User> users=(List <User>) request.getAttribute("userlist");
+			
+			if(users ==null || users.isEmpty()){
+			%>
+				<tr colspan="3"><td>No user found!!!!</td></tr>
+				<% 
+			}else{
+				
+		     for(User user : users) {
+		     %>
+				<tr>
+					<td><%user.getId(); %></td>
+					<td><%user.getName(); %></td>
+					<td><%user.getEmail(); %></td>
+
+				</tr>
+				<%
+				}
+			}
+				%>
+			</tbody>
+		</table>
+		<a href="newuser"><button>Add User</button></a>
+	</div>
+</body>
+</html>

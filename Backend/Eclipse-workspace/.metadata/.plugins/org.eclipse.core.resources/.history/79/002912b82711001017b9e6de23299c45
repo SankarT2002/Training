@@ -1,0 +1,12 @@
+package com.project.batch.service;
+
+import org.springframework.stereotype.Service;
+
+import com.project.batch.repository.UserRepository;
+
+@Service
+public class UserService {
+	private UserRepository repo;
+	
+	
+}

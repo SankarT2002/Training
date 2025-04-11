@@ -1,0 +1,36 @@
+*{
+  margin:25px; padding: 15px;
+  background-color:moccasin;
+
+}
+#p1{
+    width:50%;
+    text-align: justify;
+    word-spacing: 2px;
+    font-weight: bolder;
+    font-style:italic;
+    font-size: 20px;
+}
+#p2{
+
+    width:50%;
+    text-align: justify;
+    word-spacing: 2px;
+    font-style:italic;
+    font-size: 20px;
+}
+#right{
+    position: absolute; top: 0px; right: 0px;
+    width :40%;
+    text-align: justify;
+    word-spacing: 2px;
+    font-style:italic;
+    font-size: 20px;
+
+}
+#details{
+    position: absolute;top :600px ; right: 180px;
+    font-weight: bolder;
+    font-size: larger;
+    width:30%;
+}

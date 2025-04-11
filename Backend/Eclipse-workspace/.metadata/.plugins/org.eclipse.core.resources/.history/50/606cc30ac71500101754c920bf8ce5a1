@@ -1,0 +1,13 @@
+package deadlock;
+
+public class DeadLockScenario {
+	
+	static final String source1="printer";
+	static final String 
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}

@@ -1,0 +1,5 @@
+package com.project.batch.service;
+
+public class UserService {
+
+}

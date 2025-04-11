@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Know weather at your location</title>
+    <style>
+        *{
+            
+            margin: 0px;
+        }
+        #weatherapp{
+            font-family: Arial, sans-serif;
+            margin:5px;
+            padding:20px;
+            background-color:burlywood;
+            text-align: center;
+
+        }
+        h1{
+            padding:15px;
+            text-shadow: 2px 2px red;
+            background-color: skyblue;
+            
+        }
+        button{
+            border:2px solid black;
+            background-color: floralwhite;
+            width:100px;
+            height:55px;
+            border-radius: 5px;
+        }
+        button:hover{
+            background-color: gold;
+        }
+        .hidden{
+            display:none;
+        }
+        #errormessage{
+            color: red;
+            margin: 20px;
+            font-size: larger;
+            background-color: white;
+        }
+        input{
+            margin: 20px;
+            border:2px solid black;
+            background-color: floralwhite;
+            width:250px;
+            height:50px;
+            border-radius: 5px;
+        }
+        #weathericon{
+            width:150px;
+            height:150px;
+        }
+    </style>
+</head>
+<body>
+    <div id="weatherapp">
+    <h1>GET WEATHER AT YOUR LOCATION</h1>
+
+    <input type="text" id="cityname" placeholder="Enter your city name" />
+    <br><br>
+
+    <button id="getweather">Get Weather</button>
+
+    <div id="weatherreport" class="hidden">
+        <h2 id="cityname"></h2>
+        <p id="temperature"></p>
+        <p id="description"></p>
+        <img id="weathericon" alt="weathericon">
+    </div>
+    <p id="errormessage"></p>
+</div>
+
+<script src="./weather.js"></script>
+</body>
+</html>

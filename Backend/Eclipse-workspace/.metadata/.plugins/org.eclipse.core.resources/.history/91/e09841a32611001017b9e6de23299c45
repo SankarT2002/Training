@@ -1,0 +1,5 @@
+package com.project.batch.repository;
+
+public interface UserRepository {
+
+}

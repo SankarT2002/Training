@@ -1,0 +1,24 @@
+package com.Training.Application;
+
+public class Upi {
+	
+	double amount;
+
+	public Upi(double amount) {
+		this.amount = amount;
+	}
+	
+	void upipay(double amount) {
+		System.out.println("-----UPI Payment-----");
+		
+		System.out.println(" Cashback: 1%");
+		
+		double cashback=amount*0.01;
+		
+		
+		System.out.println("Amount to be paid: "+amount);
+		System.out.println("Cashback Recieved: "+cashback);
+		
+		System.out.println("-----Payment Successfully done using UPI-----");
+	}
+}

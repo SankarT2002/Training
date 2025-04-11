@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUSTRALIA</title>
+    <style>
+         .gallery {
+            width: 100%;
+            height:100%;
+            display: grid;
+            gap: 5px;
+
+            grid-template-areas: 
+            "image1 image1 image3"
+            " image4 image5"
+            ;
+        }
+        .image{
+            object-fit: cover;
+        }
+        #image1{
+            grid-area:image1 ;
+        }
+        #image2{
+            grid-area:image2 ;
+        }
+        #image3{
+            grid-area:image3 ;
+        }
+        #image4{
+            grid-area:image4 ;
+        }
+        #image5{
+            grid-area:image5 ;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="gallery">
+        <div class="images" id="image1">
+            <figure><img src="./image/wp2032577.jpg" alt="" width="600px" height="600px"></figure>
+        </div>
+        <div class="images" >
+            <figure><img src="./image/Mohammed Shami Indian cricket player HD PNG Image_1700145250_290197030.webp"
+                    alt="" width="600px" height="600px"></figure>
+        </div>
+        <div class="images" id="image3">
+            <figure><img src="./image/wp2032483.jpg" alt="" width="600px" height="600px"></figure>
+        </div>
+        <div class="images" id="image4">
+            <figure><img
+                    src="./image/bshikhar-dhawan-cricket-player-hd-poster-art-bshi914-bshil914-original-imaeg56zvtzmwfs3.webp"
+                    alt="" width="400px" height="600px"></figure>
+        </div>
+</body>
+</html>

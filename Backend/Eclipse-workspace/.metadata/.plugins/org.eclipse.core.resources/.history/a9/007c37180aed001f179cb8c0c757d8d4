@@ -1,0 +1,16 @@
+package com.Training.Application;
+
+public class PaymentSummary {
+	
+	private double totalCreditCardAmount = 0;
+    private double totalCreditCardFee = 0;
+    private double totalDebitCardAmount = 0;
+    private double totalUpiAmount = 0;
+    private double totalUpiCashback = 0;
+    
+    public void creditcardsummary(double amount) {
+    	double fee=amount*0.02;
+    	
+    }
+
+}

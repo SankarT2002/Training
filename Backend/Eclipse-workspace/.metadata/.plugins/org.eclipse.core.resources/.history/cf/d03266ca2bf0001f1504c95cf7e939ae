@@ -1,0 +1,59 @@
+package com.Training.Application;
+
+class TransactionHistory {
+	String name;
+	String userID;
+	String paymentType;
+	double amount;
+	double totalCreditCardAmount = 0;
+	double totalCreditCardFee = 0;
+	double totalDebitCardAmount = 0;
+	double totalUpiAmount = 0;
+	double totalUpiCashback = 0;
+	double total = 0;
+
+	public TransactionHistory() {
+		// TODO Auto-generated constructor stub
+	}
+
+	public TransactionHistory(String name, String userID, String paymentType, double amount, double total) {
+		this.name = name;
+		this.userID = userID;
+		this.paymentType = paymentType;
+		this.amount = amount;
+		this.total = total;
+	}
+
+	int max = 100;
+	int count = 0;
+	TransactionHistory[] summary = new TransactionHistory[max];
+
+	public void add(String name, String userID, String paymentType, double amount, double total) {
+		if (count < max) {
+
+			summary[count] = new TransactionHistory(name, userID, paymentType, amount, total);
+			System.out.println();
+			count++;
+		}
+
+		else {
+			System.out.println("Transaction history is full");
+		}
+	}
+
+	public void displaydetails() {
+		System.out.println("No.of Transactions: " + count);
+		System.out.println("Transaction History: ");
+		if (count == 0) {
+			System.out.println("No Transaction history");
+			return;
+		}
+
+		for (int i = 0; i < count; i++) {
+			System.out.println("Name: " + name + ", UserID: " + userID + ", Payment Type- " + paymentType + "Amount: "
+					+ amount + "Total paid: " + total);
+		}
+
+	}
+
+}

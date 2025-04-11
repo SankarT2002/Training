@@ -1,0 +1,32 @@
+package com.project.batch.controller;
+
+import java.util.List;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
+
+import com.project.batch.model.User;
+import com.project.batch.service.UserService;
+
+@Controller
+public class UserController {
+	
+	private final UserService service;
+
+	public UserController(UserService service) {
+		this.service = service;
+	}
+	
+	@GetMapping("/")
+	public String dashBoard() {
+		return "dashboard";
+	}
+	
+	@GetMapping("/allusers")
+	public String allUsers(Model model){
+		List<User> alluser=service.listAll();
+		model.addAttribute("userlist", alluser);
+		return "allusers";
+	}
+}

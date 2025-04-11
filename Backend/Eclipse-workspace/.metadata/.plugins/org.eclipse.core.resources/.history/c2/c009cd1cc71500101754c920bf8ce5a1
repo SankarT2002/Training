@@ -1,0 +1,21 @@
+package deadlock;
+
+public class DeadLockScenario {
+	
+	static final String source1="printer";
+	static final String source2="Scanner";
+
+	public static void main(String[] args) {
+		Thread Thread1=new Thread();
+		Threadsecond Thread2=new Thread();
+		Thread1.start();
+		Thread2.start();
+	}
+	
+	public static class Threadfirst extends Thread{
+		
+	}public void run() {
+		synchronized(resource)
+	}
+
+}

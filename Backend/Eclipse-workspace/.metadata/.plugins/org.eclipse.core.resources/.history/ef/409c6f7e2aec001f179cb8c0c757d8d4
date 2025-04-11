@@ -1,0 +1,42 @@
+package com.Training.Application;
+import java.util.*;
+
+public class PaymentsOOPS {
+
+	public static void main(String[] args) {
+	
+		Scanner sc=new Scanner(System.in);
+		
+		System.out.println("Enter your name: ");
+		String name=sc.nextLine();
+		
+		System.out.println();
+		
+		System.out.println("Enter your name: ");
+		String UserID=sc.nextLine();
+		
+		System.out.println("Enter Payment Method :");
+		System.out.println("1 -for Credit Card");
+		System.out.println("2 -for Debit Card");
+		System.out.println("3- for UPI");
+		
+		int choice=sc.nextInt();
+		
+		System.out.println("Enter your amount: ");
+		double amount=sc.nextDouble();
+		
+		switch(choice) {
+		
+		case 1:{
+			
+		}
+		}
+		}
+	static {
+		
+		System.out.println("----------------------------------");
+		System.out.println("Welcome to my Payment Application");
+		System.out.println("----------------------------------");
+	}
+
+}

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiple Form</title>
+    <style>
+        body{
+            color:rgb(22, 12, 138) ;
+            font-size:larger;
+            background-color: hotpink;
+            margin-top: 50px;
+            margin-left: 30px;
+            margin-right: 30px;
+            margin-bottom: 50px;
+        }
+        button{
+         color:white; 
+         background-color: rgb(23, 19, 97);
+         font-size: larger;  
+        }
+        input{
+            width: 80%;
+        }
+        .forms{
+            width:100%;
+            height:100%;
+            display:grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap:30px; 
+           
+        }
+
+        .form1{
+            background-color: darkgrey;
+            padding-left: 40px;
+            height:90vh;
+        }
+        .confirmation{
+            width:normal;
+        }
+
+        .form2{
+            background-color: darkgrey;
+            padding-left: 40px;
+        }
+        .form2 button{
+            width:80%;
+        }
+
+        .form3{
+            background-color: darkgrey;
+            padding-left: 40px;
+
+        }
+
+        #messagebox{
+            height:150px;
+        }
+    </style>
+</head>
+<body>
+    <div class="forms">
+
+        <div class="form1">
+            <label for="firstname">First name </label> <br>                 
+                <input type="text" placeholder="Enter your First name"> <br> <br>
+
+            <label for="lastname">Last Name</label> <br>
+                <input type="text" placeholder="Enter your Last name"> <br><br>
+            
+            <label for="guest">How many guests are you bringing?</label> <br>
+                <input type="number"> <br><br>
+
+            <label for="date">Event date</label> <br>
+                <input type="date"> <br> <br>
+
+            <label for="time">Event Time</label> <br>
+                <input type="time">  <br><br>
+
+            <div class="confirmation">
+                <label for="confirmation">Are You coming to this event</label> <br>
+
+                <select name="confirmation" id="yourcoimg">
+                    <option value="1">Yes</option>
+                    <option value="2">No</option>
+                </select>
+
+                <br><br><br>
+            <!-- <input type="radio" id="yes" name="confirm" value="yes">
+            <label for="yes">yes</label>
+
+            <input type="radio" id="no" name="confirm" value="no">
+            <label for="no">No</label> <br><br><br> -->
+        </div>
+
+            <button>SUBMIT</button>
+
+        </div>
+
+        <div class="form2">
+
+            <label for="email">Send files to this email</label> <br>
+                <input type="email" placeholder="example@gmail.com"> <br><br>
+
+            <label for="fileupload">Upload File</label> <br>
+            <input type="file" id="myfile" name="filename">
+            <br><br>
+            <button>send file</button>
+
+        </div>
+
+        <div class="form3">
+
+            <label for="fullname">Full Name</label> <br>
+                <input type="text" placeholder="First and Last name"> <br><br>
+
+            <label for="email1">Enter your mail address</label> <br>
+                <input type="email" placeholder="example@domain.com"> <br><br>
+
+            <label for="subject">Subject</label> <br>
+            <input type="text" placeholder="subject"> <br><br>
+
+            <label for="message">Message</label> <br>
+            <textarea name="" id="" cols="50" rows="20" placeholder="Enter your message here"></textarea>
+
+            <button>Submit</button>
+
+        </div>
+    </div>
+</body>
+</html>

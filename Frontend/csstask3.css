@@ -1,0 +1,92 @@
+body{
+    background-color: aquamarine;
+    background-image: url(./images/ecofriendly.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+} 
+#headerlinkright{
+    padding: 0px;
+    text-align: end;
+    color: black;
+}
+#headerlinkleft{
+    padding: 0px;
+    text-align:left;
+    color: brown;
+}
+a:link{
+    color:darkred;
+    font-size :20px;
+    text-decoration: none;
+}
+#logo{ 
+    opacity: 100%;
+    text-align: center;
+}
+h1{
+    padding: 0px;
+    margin: 0px;
+    text-transform: uppercase;
+    color: black;
+    font-size: 90px;
+    text-align: center;
+    text-shadow: 1px 1px  red;
+}
+h2,h3{
+    text-transform: uppercase;
+    text-align: center;
+    text-shadow: 1px 1px red;
+}
+h3{
+    font-size: 25px;
+}
+#description{
+    font-weight: 900;
+    font-style: italic;
+   text-align: center;
+   color: darkred;
+}
+#list{
+    margin: 100px;
+    background-color: azure;
+    opacity: 0.75;
+    width: 87%;
+    height:420px;
+}
+#Blueberry_and_pecans{
+    position: absolute;
+    left:5%;top: 82%; 
+    padding: 10px;
+    opacity: 1;
+}
+
+#Cranberry_and_walnut{
+    position: absolute;
+    padding: 10px;
+    left:25%;top:82%;
+    opacity: 1;
+
+}
+
+#Spicy_Cherry_and_almonds{
+    position:absolute;
+    padding: 10px;
+    top:82%;left:45%;
+    opacity: 1;
+} 
+
+#Smoky_maple_pecans{
+    position:absolute;
+    top:82%;right:9%;
+    padding: 10px; 
+    opacity: 1;  
+}
+
+
+#read{
+    color:black;
+    text-shadow: 1px 1px white;
+    text-align: center;
+
+}
+
